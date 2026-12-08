@@ -1,0 +1,21 @@
+# Personal eye photos & local calibration — NEVER commit these!
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+*.heic
+*_config.json
+eye_config.json
+
+# Generated outputs & caches
+*.mp4
+*.gif
+*.mov
+*.webm
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
